@@ -3,7 +3,7 @@
 
 package:
   name: r-mockthat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 73cc9e0dfbb1fd893288c317dc90d43c55696b3ae8ef3a2845eeea7bef23470a
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
